@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+
+    <!-- Basic SEO -->
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#000000" />
+    <meta name="title" content="Fyntraxis – Web Development & Creative Branding" />
+    <meta
+      name="description"
+      content="Fyntraxis – Expert in Web Development, UI/UX Design, Social Media Management, and Creative Branding. We craft digital experiences that elevate your brand."
+    />
+    <meta
+      name="keywords"
+      content="Fyntraxis, web development, UI UX design, creative agency, social media marketing, branding, website design, digital solutions"
+    />
+    <meta name="author" content="Fyntraxis Team" />
+
+    <!-- Open Graph for Social Media -->
+    <meta property="og:title" content="Fyntraxis – Web Development & Branding Experts" />
+    <meta
+      property="og:description"
+      content="We build digital experiences through Web Development, UI/UX, and Creative Branding. Elevate your brand with Fyntraxis."
+    />
+    <meta property="og:image" content="%PUBLIC_URL%/logo192.png" />
+    <meta property="og:url" content="https://fyntraxis.in" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="en_IN" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Fyntraxis – Web Development & Branding Experts" />
+    <meta
+      name="twitter:description"
+      content="Fyntraxis offers cutting-edge Web Development, UI/UX Design, and Branding solutions to help businesses grow online."
+    />
+    <meta name="twitter:image" content="%PUBLIC_URL%/logo192.png" />
+
+    <!-- Apple and Manifest -->
+    <link rel="apple-touch-icon" href="%PUBLIC_URL%/logo192.png" />
+    <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
+
+    <!-- Favicon -->
+    <link rel="icon" href="%PUBLIC_URL%/favicon.ico" />
+
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <title>Fyntraxis – Web Development, UI/UX & Creative Branding</title>
+
+    <!-- Block Inspect Mode -->
+    <script>
+      // Disable Right Click
+      document.addEventListener('contextmenu', (e) => e.preventDefault());
+
+      // Disable F12, Ctrl+Shift+I/J/U
+      document.addEventListener('keydown', (e) => {
+        if (
+          e.key === 'F12' ||
+          (e.ctrlKey && e.shiftKey && ['I', 'J', 'C'].includes(e.key)) ||
+          (e.ctrlKey && e.key === 'U')
+        ) {
+          e.preventDefault();
+        }
+      });
+
+      // Optional: Block console opening attempts
+      (function () {
+        const handler = setInterval(() => {
+          const start = performance.now();
+          debugger;
+          if (performance.now() - start > 100) {
+            document.body.innerHTML =
+              "<h2 style='color:red;text-align:center;margin-top:20%;'>Developer tools are disabled for security reasons.</h2>";
+            clearInterval(handler);
+          }
+        }, 500);
+      })();
+    </script>
+  </head>
+
+  <body>
+    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <div id="root"></div>
+  </body>
+</html>
