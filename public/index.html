@@ -3,79 +3,106 @@
   <head>
     <meta charset="utf-8" />
 
-    <!-- Basic SEO -->
+    <!-- 🌐 Viewport & Theme -->
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#000000" />
-    <meta name="title" content="Fyntraxis – Web Development & Creative Branding" />
+
+    <!-- 🧭 Primary SEO -->
+    <title>Fyntraxis – Web Development, UI/UX & Creative Branding</title>
+    <meta
+      name="title"
+      content="Fyntraxis – Web Development, UI/UX Design, Social Media Management & Creative Branding"
+    />
     <meta
       name="description"
-      content="Fyntraxis – Expert in Web Development, UI/UX Design, Social Media Management, and Creative Branding. We craft digital experiences that elevate your brand."
+      content="Fyntraxis is a student-led creative studio delivering cutting-edge web development, UI/UX design, digital marketing, and branding solutions for businesses and startups."
     />
     <meta
       name="keywords"
-      content="Fyntraxis, web development, UI UX design, creative agency, social media marketing, branding, website design, digital solutions"
+      content="Fyntraxis, web development, UI UX design, creative studio, digital marketing, branding, website design, social media management, creative agency, India"
     />
     <meta name="author" content="Fyntraxis Team" />
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+    <link rel="canonical" href="https://fyntraxis.in/" />
 
-    <!-- Open Graph for Social Media -->
-    <meta property="og:title" content="Fyntraxis – Web Development & Branding Experts" />
+    <!-- 🔍 Open Graph / Facebook -->
+    <meta property="og:title" content="Fyntraxis – Web Development & Creative Branding Experts" />
     <meta
       property="og:description"
       content="We build digital experiences through Web Development, UI/UX, and Creative Branding. Elevate your brand with Fyntraxis."
     />
     <meta property="og:image" content="%PUBLIC_URL%/logo192.png" />
-    <meta property="og:url" content="https://fyntraxis.in" />
+    <meta property="og:url" content="https://fyntraxis.in/" />
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="en_IN" />
+    <meta property="og:site_name" content="Fyntraxis" />
 
-    <!-- Twitter Card -->
+    <!-- 🐦 Twitter -->
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Fyntraxis – Web Development & Branding Experts" />
     <meta
       name="twitter:description"
-      content="Fyntraxis offers cutting-edge Web Development, UI/UX Design, and Branding solutions to help businesses grow online."
+      content="Fyntraxis offers Web Development, UI/UX Design, and Branding solutions to help businesses grow online."
     />
     <meta name="twitter:image" content="%PUBLIC_URL%/logo192.png" />
+    <meta name="twitter:creator" content="@fyntraxis" />
 
-    <!-- Apple and Manifest -->
+    <!-- 📱 App Icons -->
     <link rel="apple-touch-icon" href="%PUBLIC_URL%/logo192.png" />
+    <link rel="icon" href="%PUBLIC_URL%/favicon.ico" />
     <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
 
-    <!-- Favicon -->
-    <link rel="icon" href="%PUBLIC_URL%/favicon.ico" />
-
-    <!-- Google Fonts -->
+    <!-- 🖋 Fonts -->
     <link
       href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
 
-    <title>Fyntraxis – Web Development, UI/UX & Creative Branding</title>
+    <!-- 🏢 Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Fyntraxis",
+        "url": "https://fyntraxis.in",
+        "logo": "https://fyntraxis.in/logo192.png",
+        "sameAs": [
+          "https://www.instagram.com/fyntraxis/",
+          "https://www.linkedin.com/company/fyntraxis/",
+          "https://wa.me/916362860907?text=Hello%20Team%20Fyntraxis!"
+        ],
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "email": "team@fyntraxis.in",
+          "contactType": "Customer Support"
+        }
+      }
+    </script>
 
-    <!-- Block Inspect Mode -->
+    <!-- 🚫 Block Inspect Mode (Anti-Debug Script) -->
     <script>
       // Disable Right Click
-      document.addEventListener('contextmenu', (e) => e.preventDefault());
+      document.addEventListener("contextmenu", (e) => e.preventDefault());
 
-      // Disable F12, Ctrl+Shift+I/J/U
-      document.addEventListener('keydown', (e) => {
+      // Disable F12, Ctrl+Shift+I/J/U/C
+      document.addEventListener("keydown", (e) => {
         if (
-          e.key === 'F12' ||
-          (e.ctrlKey && e.shiftKey && ['I', 'J', 'C'].includes(e.key)) ||
-          (e.ctrlKey && e.key === 'U')
+          e.key === "F12" ||
+          (e.ctrlKey && e.shiftKey && ["I", "J", "C"].includes(e.key)) ||
+          (e.ctrlKey && e.key === "U")
         ) {
           e.preventDefault();
         }
       });
 
-      // Optional: Block console opening attempts
+      // Detect DevTools Opening
       (function () {
         const handler = setInterval(() => {
           const start = performance.now();
           debugger;
           if (performance.now() - start > 100) {
             document.body.innerHTML =
-              "<h2 style='color:red;text-align:center;margin-top:20%;'>Developer tools are disabled for security reasons.</h2>";
+              "<h2 style='color:red;text-align:center;margin-top:20%;font-family:sans-serif;'>Developer tools are disabled for security reasons.</h2>";
             clearInterval(handler);
           }
         }, 500);
