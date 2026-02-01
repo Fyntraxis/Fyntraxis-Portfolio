@@ -5,6 +5,7 @@ import HeartBridge from "../image/HeartBridge.png";
 import Fruits from "../image/Fruits.png";
 import HanishPortfolio from "../image/HanishPortfolio.png";
 import Swani from "../image/Swani.png";
+import Gimg6 from "../image/Gimg6.JPEG";
 
 const projects = [
   {
@@ -14,6 +15,14 @@ const projects = [
     link: "globalcaresurgical.in",
     time: "3 months 2025",
   },
+  {
+  title: "Daily Go – Admin Payment & Management Portal",
+  img: Gimg6, // add relevant project image
+  desc: "Admin Payment Daily Go is a secure and scalable management portal developed to handle partner payments, transaction tracking, and operational workflows for Daily Go. The platform ensures transparency, efficiency, and smooth financial operations through a centralized admin dashboard.",
+  link: "adminpaymentdailygo.co.in",
+  time: "2 months · 2025",
+  },
+
   {
     title: "Daily Go Live - Marketplace Website",
     img: DailyGo,

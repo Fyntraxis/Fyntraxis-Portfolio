@@ -1,18 +1,19 @@
 import React from "react";
 import Hanish from "../image/Hanish.png";
-import Ankitha from "../image/Ankitha.png";
-import Bhoomika from "../image/Bhoomika.png";
-import Shreyas from "../image/Shreyas.png";
-import Anjali from "../image/Anjali.jpg";
+// import Ankitha from "../image/Ankitha.png";
+import Bhoomika from "../image/Bhoomika.jpeg";
+// import Shreyas from "../image/Shreyas.png";
+import Yashu from "../image/Yashu.jpg";
+// import Anjali from "../image/Anjali.jpg";
 import { Link } from "react-router-dom";
 
 const About3 = () => {
   const team = [
-    { name: "Hanish S S", role: "Team Lead", img: Hanish, quote: "Full Stack Web Developer" },
-    { name: "Bhoomika H R", role: "Junior Developer", img: Bhoomika, quote: "Frontend Developer" },
-    { name: "Ankitha", role: "Graphic Designer", img: Ankitha, quote: "Social Media Admin" },
-    { name: "Anjali D P", role: "UI/UX Designer", img: Anjali, quote: "Figma" },
-    { name: "Shreyas", role: "Advisor", img: Shreyas, quote: "Document Management" },
+    { name: "Hanish S S", role: "Founder", img: Hanish, quote: "Full Stack Web Developer" },
+    { name: "Bhoomika H R", role: "", img: Bhoomika, quote: "UI/UX Designer" },
+    // { name: "Ankitha", role: "Graphic Designer", img: Ankitha, quote: "Social Media Admin" },
+    // { name: "Anjali D P", role: "UI/UX Designer", img: Anjali, quote: "Social Media Admin" },
+    { name: "Yashaswini ", role: "", img: Yashu, quote: "Front-end Developer" },
   ];
 
   return (
@@ -27,28 +28,43 @@ const About3 = () => {
         </h2>
       </div>
 
-      {/* Team Grid */}
-      <div className="bg-[#DFEBFF] border border-blue-200 rounded-2xl max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6 p-6 sm:p-8">
+     {/* Team Grid */}
+      <div className="bg-[#DFEBFF] border border-blue-200 rounded-2xl 
+      max-w-6xl mx-auto 
+      grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 
+      gap-8 p-8 place-items-center">
+
         {team.map((member, idx) => (
           <div
             key={idx}
-            className="flex flex-col items-center text-center p-4 sm:p-6   transition-transform transform hover:-translate-y-2"
+            className="flex flex-col items-center text-center 
+            backdrop-blur-sm 
+            rounded-xl p-6 w-full max-w-xs
+            transition-all duration-300 
+            hover:-translate-y-2 hover:shadow-xl hover:shadow-blue-200"
           >
             <img
               src={member.img}
               alt={member.name}
-              className="w-24 h-24 sm:w-28 sm:h-28 md:w-32 md:h-32 rounded-full object-cover mb-4"
+              className="w-28 h-28 rounded-full object-cover mb-4 
+              ring-4 ring-blue-100"
             />
-            <h3 className="font-semibold text-black mb-1 text-sm sm:text-base md:text-lg">
+
+            <h3 className="font-semibold text-black text-lg mb-1">
               {member.name}
             </h3>
-            <p className="text-xs sm:text-sm md:text-base text-gray-700 mb-1">
+
+            <p className="text-sm text-blue-700 font-medium mb-1">
               {member.role}
             </p>
-            <p className="text-xs sm:text-sm text-gray-500">{member.quote}</p>
+
+            <p className="text-xs text-gray-500">
+              {member.quote}
+            </p>
           </div>
         ))}
       </div>
+
 
       {/* Contact Section */}
       <div className="flex justify-center mt-20 px-4 sm:px-8">

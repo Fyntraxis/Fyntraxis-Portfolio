@@ -1,9 +1,9 @@
 import React from "react";
-import Person1 from "../image/Person1.jpg";
-import Person2 from "../image/Person2.jpg";
-import Person3 from "../image/Person3.jpg";
-import Person4 from "../image/Person4.jpg";
-import Person5 from "../image/Person5.jpg";
+import Heroimg1 from "../image/Heroimg1.png";
+import Heroimg2 from "../image/Heroimg2.png";
+import Heroimg3 from "../image/Heroimg3.png";
+import Heroimg4 from "../image/Heroimg4.png";
+import Heroimg5 from "../image/Heroimg5.png";
 import Vedio1 from "../image/Vedio1.mp4";
 import { Link } from "react-router-dom";
 
@@ -46,13 +46,13 @@ const Hero1 = () => {
           </h3>
 
           {/* Overlapping Profile Images */}
-          <div className="flex justify-center -space-x-3">
-            {[Person1, Person2, Person3, Person4, Person5].map((img, i) => (
+          <div className="flex item-center justify-center gap-3">
+            {[Heroimg1,Heroimg2,Heroimg3,Heroimg4,Heroimg5].map((img, i) => (
               <img
                 key={i}
                 src={img}
-                alt="team"
-                className="w-8 sm:w-10 h-8 sm:h-10 rounded-full border-2 border-white object-cover"
+                alt={'team-${i}'}
+                className="w-8 sm:w-10 h-8 sm:h-10 rounded-full object-cover block "
               />
             ))}
           </div>

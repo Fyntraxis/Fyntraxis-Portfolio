@@ -1,8 +1,9 @@
 import React from "react";
 import { CiClock2 } from "react-icons/ci";
 import Gimg1 from "../image/Gimg1.jpg";
-import Gimg2 from "../image/Gimg2.png";
+import Gimg5 from "../image/Gimg5.JPEG";
 import Gimg3 from "../image/Gimg3.jpg";
+import Gimg6 from "../image/Gimg6.JPEG";
 
 const galleryCards = [
   {
@@ -13,7 +14,7 @@ const galleryCards = [
     link: "globalcaresurgical.in",
   },
   {
-    img: Gimg2,
+    img: Gimg5,
     date: "22/08/2025",
     title: "Daily Go Live - is all set to launch",
     desc: "We are thrilled to announce that Daily Go will be launching very soon! Get ready for daily bulk deals at wholesale prices — making shopping smarter, faster, and more convenient. Stay tuned for the big reveal!",
@@ -25,6 +26,13 @@ const galleryCards = [
   title: "Visited Global Care Surgicals Warehouse",
   desc: "We had an engaging visit to the Global Care Surgicals warehouse to get a firsthand look at their inventory management, logistics, and operational workflows. It was an insightful experience that allowed us to understand their processes better, explore efficiency improvements, and strengthen our collaboration for future projects.",
   link: "globalcaresurgical.in",
+  },
+  {
+  img: Gimg6, // add the image for admin panel launch
+  date: "04/01/2025",
+  title: "Admin Payment Portal for Daily Go is Live",
+  desc: "We are excited to announce the successful launch of the Admin Payment & Management Portal for Daily Go. This new platform streamlines partner payments, transaction tracking, and operational management, ensuring better transparency, efficiency, and control. The portal is designed to support Daily Go’s growing ecosystem with secure and scalable backend management.",
+  link: "adminpaymentdailygo.co.in",
   },
 ];
 

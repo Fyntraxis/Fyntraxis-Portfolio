@@ -2,19 +2,18 @@ import React from "react";
 import Image17 from "../image/Image17.png";
 import Image18 from "../image/Image18.png";
 import Hanish from "../image/Hanish.png";
-import Ankitha from "../image/Ankitha.png";
-import Bhoomika from "../image/Bhoomika.png";
-import Shreyas from "../image/Shreyas.png";
-import Anjali from "../image/Anjali.jpg";
+import Bhoomika from "../image/Bhoomika.jpeg";
+// import Shreyas from "../image/Shreyas.png";
+import Yashu from "../image/Yashu.jpg";
+// import Anjali from "../image/Anjali.jpg";
 import { MdEmail } from "react-icons/md";
 import { FaWhatsapp, FaInstagram, FaLinkedinIn } from "react-icons/fa";
 
 const teamMembers = [
-  { img: Hanish, name: "Hanish H S", role: "Team Lead ", des:" Full-Stack Developer" },
-  { img: Bhoomika, name: "Bhoomika H R", role: "Junior Developer ", des:" Frontend Developer" },
-  { img: Ankitha, name: "Ankitha", role: "Social MediaHandler ", des:" Graphic Designer" },
-  { img: Anjali, name: "Anjali D P", role: "UI/UX Designer ", des:" Figma " },
-  { img: Shreyas, name: "Shreyas", role: "Advisor ", des:" Document Management" },
+  { img: Hanish, name: "Hanish S S", role: "Founder ", des:" Full-Stack Developer" },
+  { img: Bhoomika, name: "Bhoomika H R", role:"", des:" UI / UX designer" },
+  // { img: Anjali, name: "Anjali D P", role: "UI/UX Designer ", des:" Social Media Admin " },
+  { img: Yashu, name: "Yashaswini", role: "", des:" Front-end Developer" },
 ];
 
 const contactDetails = [
